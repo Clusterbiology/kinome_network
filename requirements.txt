@@ -1,0 +1,5 @@
+# Versions reported in the manuscript (Python 3.11).
+numpy==1.24.3
+pandas==2.3.3
+networkx==3.4.2
+scipy==1.13.1
