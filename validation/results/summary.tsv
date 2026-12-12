@@ -1,0 +1,4 @@
+case	n_seeds	n_zero_seeds	n_mapped_seeds	n_nonzero_scores	n_abs_0_10	n_expected	n_seed_excluded	n_missing	n_evaluable	n_agreement	n_agreement_abs_0_10
+BRAF_up	1	0	1	3192	713	8	0	0	8	8	6
+BRAF_down	1	0	1	3192	713	8	0	0	8	8	6
+AKT1_up	1	0	1	4133	479	6	0	0	6	5	3
