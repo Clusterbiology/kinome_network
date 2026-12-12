@@ -1,0 +1,3 @@
+gene	uniprot	expression
+KIN_A	DEMO_001	1.0
+KIN_D	DEMO_004	0.5
